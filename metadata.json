@@ -1,0 +1,8 @@
+{
+  "name": "Remix Forest \u0026 Deforestation Monitoring Ingestion",
+  "description": "Phase 1 deterministic, cloud-native spatial data ingestion module with Pydantic v2 validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

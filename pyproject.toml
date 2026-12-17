@@ -1,0 +1,51 @@
+[project]
+name = "forest-monitoring-ingestion"
+version = "0.1.0"
+description = "Phase 1 deterministic, cloud-native spatial data ingestion module for Agentic AI Forest and Deforestation Monitoring."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "affine>=2.4.0",
+    "async-geotiff>=0.3.0",
+    "earthengine-api>=1.4.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.27.0",
+    "langgraph>=1.0.0",
+    "langgraph-checkpoint-sqlite>=2.0.0",
+    "numpy>=2.0.0",
+    "obstore>=0.4.0",
+    "pillow>=11.0.0",
+    "planetary-computer>=1.0.0",
+    "pydantic>=2.9.0",
+    "pydantic-ai>=1.0.0",
+    "pydantic-settings>=2.6.0",
+    "pyproj>=3.7.0",
+    "pystac>=1.11.0",
+    "pystac-client>=0.8.5",
+    "rasterio>=1.4.2",
+    "scikit-learn>=1.5.0",
+    "shapely>=2.0.6",
+    "torch>=2.5.0",
+    "uvicorn>=0.32.0",
+    "xarray>=2024.11.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
